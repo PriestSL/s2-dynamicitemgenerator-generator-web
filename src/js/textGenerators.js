@@ -18,7 +18,7 @@ let modifiedMinWeaponDurability;
 let modifiedMaxWeaponDurability;
 let modifiedGrenadeSettings;
 let modifiedAmmoByWeaponClass;
-let modsCompatibility;
+let modsCompatibility = {};
 
 var oArmorLoadoutSettings;
 var oWeaponLoadoutSettings;
